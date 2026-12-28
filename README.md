@@ -16,7 +16,7 @@ Booking temple darshan and pooja tickets usually means queues, phone calls, or v
 
 - **Backend:** Python, Django 4.2
 - **Frontend:** Django templates, HTML, CSS, JavaScript (`templates/`, `static/`)
-- **Database:** SQLite (seeded catalog committed for instant demo deploys)
+- **Database:** SQLite (local/demo; database not committed in this public copy)
 - **Deployment:** Render blueprint (`render.yaml`)
 
 ## Project structure
