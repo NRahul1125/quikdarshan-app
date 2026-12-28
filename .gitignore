@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Virtual environment (bundled locally, ~300MB — never commit)
+env/
+
+# Django collectstatic output (built on the server)
+staticfiles/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+db.sqlite3
+.env

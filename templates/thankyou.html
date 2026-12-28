@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Thank you{% endblock title %}
+{% block content %}
+<h1>Thank you</h1>
+<h3>Your tickets will be sent to the registered email.</h3>
+{% if order_id %}
+<p class="mt-3">
+  Your order ID is <strong>{{ order_id }}</strong> (Order value: Rs. {{ amount }}).
+  Keep it safe to track your order.
+</p>
+{% endif %}
+{% endblock content %}
+{% block body %}
+<script>
+  // Order placed - empty the cart so it doesn't carry over
+  localStorage.removeItem('cart');
+  var b = document.getElementById('cart');
+  if (b) b.innerHTML = '0';
+</script>
+{% endblock body %}
