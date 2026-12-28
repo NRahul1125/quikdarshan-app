@@ -1,5 +1,7 @@
 # QuikDarshan — Temple Darshan & Pooja Ticket Booking
 
+**Live app:** https://quikdarshan.onrender.com
+
 Booking temple darshan and pooja tickets usually means queues, phone calls, or visiting in person. QuikDarshan is a Django e-commerce web app where devotees browse temples, add darshan/pooja tickets to a cart, check out online, and track their orders.
 
 ## Features
